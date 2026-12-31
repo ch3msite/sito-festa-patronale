@@ -1,0 +1,3 @@
+User-agent: *
+Disallow:
+Sitemap: https://ch3msite.github.io/sito-festa-patronale/sitemap.xml

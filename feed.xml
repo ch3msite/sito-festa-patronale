@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom" xmlns:media="http://search.yahoo.com/mrss/">
+    <title>Festeggiamenti San Generoso martire</title>
+    <link href="https://ch3msite.github.io/sito-festa-patronale/feed.xml" rel="self" />
+    <link href="https://ch3msite.github.io/sito-festa-patronale" />
+    <updated>2026-12-31T12:10:46+01:00</updated>
+    <author>
+        <name>Michele</name>
+    </author>
+    <id>https://ch3msite.github.io/sito-festa-patronale</id>
+
+    <entry>
+        <title>Ringraziamenti agli sponsor</title>
+        <author>
+            <name>Michele</name>
+        </author>
+        <link href="https://ch3msite.github.io/sito-festa-patronale/news/comitato-san-generoso-martire/"/>
+        <id>https://ch3msite.github.io/sito-festa-patronale/news/comitato-san-generoso-martire/</id>
+        <media:content url="https://ch3msite.github.io/sito-festa-patronale/media/posts/1/paese.jpg" medium="image" />
+
+        <updated>2026-12-30T15:14:44+01:00</updated>
+            <summary type="html">
+                <![CDATA[
+                        <img src="https://ch3msite.github.io/sito-festa-patronale/media/posts/1/paese.jpg" alt="" />
+                    Il Comitato festeggiamenti di San Generoso Martire ringrazia gli sponsor. i Nostri&hellip;
+                ]]>
+            </summary>
+        <content type="html">
+            <![CDATA[
+                    <p><img src="https://ch3msite.github.io/sito-festa-patronale/media/posts/1/paese.jpg" class="type:primaryImage" alt="" /></p>
+                <h6 class="align-center">Il Comitato festeggiamenti di San Generoso Martire ringrazia gli sponsor.<br><br>i Nostri sponsor sono visibile nell'apposita sezione del sito "i Nostri sponsor".</h6>
+            ]]>
+        </content>
+    </entry>
+</feed>

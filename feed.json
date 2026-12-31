@@ -1,0 +1,29 @@
+{
+    "version": "https://jsonfeed.org/version/1",
+    "title": "Festeggiamenti San Generoso martire",
+    "description": "",
+    "home_page_url": "https://ch3msite.github.io/sito-festa-patronale",
+    "feed_url": "https://ch3msite.github.io/sito-festa-patronale/feed.json",
+    "user_comment": "",
+    "icon": "https://ch3msite.github.io/sito-festa-patronale/media/website/Monte_San_Giovanni_in_Sabina-Gonfalone.png",
+    "author": {
+        "name": "Michele"
+    },
+    "items": [
+        {
+            "id": "https://ch3msite.github.io/sito-festa-patronale/news/comitato-san-generoso-martire/",
+            "url": "https://ch3msite.github.io/sito-festa-patronale/news/comitato-san-generoso-martire/",
+            "title": "Ringraziamenti agli sponsor",
+            "summary": "Il Comitato festeggiamenti di San Generoso Martire ringrazia gli sponsor. i Nostri&hellip;",
+            "content_html": "<h6 class=\"align-center\">Il Comitato festeggiamenti di San Generoso Martire ringrazia gli sponsor.<br><br>i Nostri sponsor sono visibile nell'apposita sezione del sito \"i Nostri sponsor\".</h6>",
+            "image": "https://ch3msite.github.io/sito-festa-patronale/media/posts/1/paese.jpg",
+            "author": {
+                "name": "Michele"
+            },
+            "tags": [
+            ],
+            "date_published": "2026-12-30T15:14:44+01:00",
+            "date_modified": "2026-12-31T12:10:46+01:00"
+        }
+    ]
+}
